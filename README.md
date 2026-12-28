@@ -1,6 +1,6 @@
 # WPS JSA & Excel Automation Toolkit
 
-> 实用、可直接落地的 **Excel VBA 提速/拆表/批导 PDF/按表头合并/发信模块**、**Power Query M 脚本** 与 **WPS 原生 JS 宏（JSA）脚本**（MIT 开源免费使用）。
+> 实用、可直接落地的 **Excel VBA 提速/两表核对/拆表/批导 PDF/按表头合并/发信模块**、**Power Query M 脚本** 与 **WPS 原生 JS 宏（JSA）脚本**（MIT 开源免费使用）。
 > 由 **智表工坊 (SmartGrid Studio)** 维护 — 专注个人职场与企业团队的 Excel 公式、VBA 宏、WPS JS 宏、腾讯文档/WPS 在线智能表格及 Google Sheets 自动化。
 
 - **官网与案例导航**：https://sheetvba.com/
@@ -13,10 +13,11 @@
 
 ---
 
-## 包含模块（Modules — 共 10 套工程模块）
+## 包含模块（Modules — 共 11 套工程模块）
 
 | 文件路径 | 适用环境 | 核心功能 |
 | :--- | :--- | :--- |
+| `vba/CompareTwoSheetsDiff.bas` | Windows / Mac Microsoft Excel | 使用原生 `Collection` 跨平台一键核对「旧表」与「新表」差异：自动在「新表」绿标新增行、红标变动单元格，并生成独立《核对差异清单》自动计算数值差额（保护超 15 位长编号不抹零） |
 | `vba/CleanGhostRowsAndCols.bas` | Windows / Mac Microsoft Excel | 自动定位真实数据边界，安全删除几十万行「幽灵空白行/空列」与冗余格式，解决大表体积暴涨与打开卡死问题 |
 | `vba/SplitSheetToWorkbooks.bas` | Windows / Mac Microsoft Excel | 使用原生 `Collection`（规避 Mac 429 报错）按指定列一键拆分为多个独立 `.xlsx`，内置非法字符清洗、去空格与自动建子目录 |
 | `vba/BatchOutlookEmailAndPayslips.bas` | Windows Excel + 经典 Outlook | 批量生成带独立附件的 Outlook 邮件草稿 + 用 `.Text` 保留格式自动拼装 HTML 电子工资条草稿（支持断点续跑状态回写） |
