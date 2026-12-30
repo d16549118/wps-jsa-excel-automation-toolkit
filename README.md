@@ -13,7 +13,7 @@
 
 ---
 
-## 包含模块（Modules — 共 11 套工程模块）
+## 包含模块（Modules — 共 12 套工程模块）
 
 | 文件路径 | 适用环境 | 核心功能 |
 | :--- | :--- | :--- |
@@ -27,6 +27,7 @@
 | `wps-jsa/MergeSheetsByHeaderJSA.js` | WPS Office 个人免费版 / 专业版（免装 VBA 插件） | 按标准化表头名称智能对齐合并表头顺序打乱/新增扩展列的多张分表，自动跳过全空行 |
 | `wps-jsa/SplitSheetToWorkbooksJSA.js` | WPS Office 个人免费版 / 专业版（免装 VBA 插件） | 内存中 `Map` 分组一次性写出独立 `.xlsx` 工作簿，自动清洗非法文件名字符并保留首行表头样式 |
 | `wps-jsa/BatchExportPDFJSA.js` | WPS Office 个人免费版 / 专业版（免装 VBA 插件） | 免费原生 JS 宏一键将所有可见工作表按横向 1 页宽 + 重复顶端表头批量无变形导出为 PDF |
+| `wps-jsa/CompareTwoSheetsDiffJSA.js` | WPS Office 个人免费版 / 专业版（免装 VBA 插件） | 使用内存数组 + `Map` 哈希索引一键核对「旧表」与「新表」差异：自动绿标新增行、红标变动格，并生成独立《核对差异清单》自动计算差额（保护超 15 位长编号不抹零） |
 | `power-query/MergeMismatchedHeaders.pq` | Excel 2016+ / Office 365 Power Query | 读取文件夹内所有 `.xlsx`，自动清洗表头空格与全半角括号，按标准化列名无损追加合并 |
 
 ---
